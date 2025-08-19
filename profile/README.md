@@ -25,23 +25,6 @@ Proyek ini bertujuan untuk membangun arsitektur otomatisasi alur kerja yang dapa
 - API terhubung langsung antara Flutter dan n8n.
 - Mendukung *semantic search* dengan *vector embeddings*.
 
-## 🚀 Cara Menjalankan
-### 1. Jalankan docker compose
-```bash
-docker compose up -d
-```
-### 2. Jalankan backend
-```bash
-cd backend-express
-npm run start
-```
-### 3. Jalankan flutter
-```bash
-cd mobile-tsel-ai-lab
-flutter pub get
-flutter run
-```
-
 ## 👥 Kontributor
 
 Terima kasih kepada semua anggota tim yang telah berkontribusi dalam pengembangan proyek ini:
